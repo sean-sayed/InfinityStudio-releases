@@ -2,14 +2,12 @@
 
 A photo editor for Windows 10 and 11 (64-bit).
 
-**[Download the newest version](https://github.com/sean-sayed/InfinityStudio-releases/releases/latest)**
+**[Download Infinity Studio](https://github.com/sean-sayed/InfinityStudio-releases/releases/latest/download/InfinityStudio-Setup.exe)**
 
-1. Get the file ending in `windows-x64.zip`.
-2. Right-click it and choose **Extract All**. Pick a folder you may write to, not "Program Files".
-3. Start `InfinityStudio.exe`.
+Open the file and press **Install**. No administrator rights are needed. Windows does not know the maker yet, so it warns first: choose **More info**, then **Run anyway**.
 
-Windows does not know the maker yet, so it may warn at the first start. The `.sha256` file holds the checksum of the download.
+Later versions come from inside the program: it tells you when there is one and installs it when you say so. Each update is signed, and the program refuses any that is not.
 
-Later versions install from inside the program: **Help, Check for updates**. Each one is signed, and the program refuses anything that is not.
+[What is new](https://github.com/sean-sayed/InfinityStudio-releases/releases/latest), checksums, and a `.zip` for those who prefer no installer.
 
-This is an early version. Keep copies of pictures that matter. The licenses of the parts it uses are in the `licenses` folder of the download.
+This is an early version. Keep copies of pictures that matter. The licenses of the parts it uses are in the `licenses` folder of the program.
